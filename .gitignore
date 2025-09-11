@@ -1,0 +1,6 @@
+recipe-rag
+data/raw/*
+data/processed/*
+data/vectorstore/*
+src/__pycache__
+.vscode

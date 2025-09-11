@@ -1,0 +1,10 @@
+pandas
+numpy
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+python-dotenv
+pydantic
+rich
+streamlit
