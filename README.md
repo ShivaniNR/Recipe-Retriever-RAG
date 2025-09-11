@@ -229,4 +229,4 @@ This project is open source and available under the MIT License.
 - Built with [Streamlit](https://streamlit.io/)
 - Embedding models from [Sentence Transformers](https://www.sbert.net/)
 - Vector search with [FAISS](https://github.com/facebookresearch/faiss)
-- Recipe data from [Food.com dataset](https://www.kaggle.com/irkaal/foodcom-recipes)
+- Recipe data from [Food.com dataset](https://www.kaggle.com/datasets/irkaal/foodcom-recipes-and-reviews)

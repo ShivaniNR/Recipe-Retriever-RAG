@@ -17,7 +17,7 @@ st.set_page_config(
 )
 
 # App title
-st.title("🍳 Recipe Search")
+st.title("🍳 Search your recipe!")
 st.markdown("Find recipes using natural language search")
 
 # Initialize session state
@@ -61,7 +61,7 @@ if st.session_state.embeddings is not None:
                     
                     # Display results
                     for result in results:
-                        with st.expander(f"🍽️ {result['name']} (Score: {result['similarity_score']:.3f})", expanded=False):
+                        with st.expander(f"🍽️ {result['name']}", expanded=False):
                             col1, col2 = st.columns([3, 1])
                             
                             with col1:
@@ -114,7 +114,7 @@ if st.session_state.embeddings is not None:
                         st.success(f"Found {len(results)} recipes for '{suggestion}'!")
                         
                         for result in results:
-                            with st.expander(f"🍽️ {result['name']} (Score: {result['similarity_score']:.3f})"):
+                            with st.expander(f"🍽️ {result['name']}"):
                                 col1, col2 = st.columns([3, 1])
                                 
                                 with col1:
